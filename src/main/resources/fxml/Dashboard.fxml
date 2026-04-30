@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.pos.java_fx_sample_login.DashboardController"
+            styleClass="dashboard-root">
+    
+    <top>
+        <HBox styleClass="navbar" alignment="CENTER_RIGHT" spacing="20">
+            <padding><Insets top="14" right="28" bottom="14" left="28"/></padding>
+            <Button text="Logout" onAction="#handleLogout" styleClass="logout-btn"/>
+        </HBox>
+    </top>
+
+    <center>
+        <VBox alignment="CENTER" spacing="20">
+            <Label fx:id="welcomeLabel" style="-fx-font-size: 20px; -fx-text-fill: #555;"/>
+            <Label text="This is Dashboard Only" style="-fx-font-size: 48px; -fx-font-weight: bold; -fx-text-fill: #333;" />
+        </VBox>
+    </center>
+</BorderPane>
