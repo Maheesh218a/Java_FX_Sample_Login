@@ -64,7 +64,9 @@
 
             <!-- Register button -->
             <Button text="Create Account" onAction="#handleRegister"
-                    styleClass="primary-btn" maxWidth="Infinity"/>
+                    styleClass="primary-btn" maxWidth="Infinity">
+                <VBox.margin><Insets top="16"/></VBox.margin>
+            </Button>
 
             <!-- Back to Login -->
             <HBox alignment="CENTER" spacing="6">

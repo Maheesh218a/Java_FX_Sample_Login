@@ -36,7 +36,9 @@
 
         <!-- Login button -->
         <Button text="Sign In" onAction="#handleLogin" styleClass="primary-btn"
-                maxWidth="Infinity"/>
+                maxWidth="Infinity">
+            <VBox.margin><Insets top="16"/></VBox.margin>
+        </Button>
 
         <!-- Register link -->
         <HBox alignment="CENTER" spacing="6">
